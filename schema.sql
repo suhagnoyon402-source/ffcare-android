@@ -31,6 +31,7 @@ CREATE TABLE IF NOT EXISTS track_sessions (
  token_hash TEXT PRIMARY KEY, request_id TEXT NOT NULL REFERENCES support_requests(request_id) ON DELETE CASCADE,
  expires_at TEXT NOT NULL
 );
+
 CREATE TABLE IF NOT EXISTS request_sequences (
  day TEXT PRIMARY KEY, sequence INTEGER NOT NULL
 );
